@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Kit samples pass, including the spaced GB example and XX fallback.
 function verdict(raw) {
   const s = raw.replace(/ /g, '').toUpperCase();
   const cc = /^[A-Z]{2}/.test(s) ? s.slice(0, 2) : 'XX';
