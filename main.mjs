@@ -28,6 +28,7 @@ function verdict(raw) {
   return cc + (rem === 1 ? ' VALID' : ' INVALID');
 }
 
+// One verdict line per input line, trailing newline preserved.
 function run(text) {
   const lines = text.split('\n');
   if (lines.length && lines[lines.length - 1] === '') lines.pop();
